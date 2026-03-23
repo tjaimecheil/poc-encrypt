@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="10.0.3" />
+    <PackageReference Include="Scalar.AspNetCore" Version="1.2.42" />
+  </ItemGroup>
+
+  <ItemGroup>
+<!--     Path al proyecto local -->
+    <ProjectReference Include="..\..\..\experts\experts-encryption\src\ExpertsEncryption.Sdk\ExpertsEncryption.Sdk.csproj" />
+  </ItemGroup>
+
+</Project>
